@@ -16,25 +16,15 @@ I am an IT student focused on building structured full-stack web applications, a
 
 ### 01 / [Styro Board Studio](https://github.com/Lemion1/styro-board-studio)
 
-`TypeScript` · `React 19` · `Vite` · `Express` · `SQLite` · `Capacitor Android`
+Foam flower-board letter composer and `1:1 mm` CNC vector exporter (`.svg` at `90`/`96 DPI` and `.tap` G-Code) for Android workshop devices and production PCs. Compiles curved or bridged typography into pure Bezier `<path>` geometry with automatic multi-sheet nesting.
 
-A foam flower-board letter composer and `1:1 mm` CNC vector generator built for Android workshop devices and production PCs. It eliminates manual text outlining on production computers by compiling curved or bridged typography into cut-ready `.svg` (`90 DPI` / `96 DPI`) and `.tap` G-Code files.
-
-- **Vector Engine (`@styro/vector-engine`):** Converts typography into pure Bezier `<path>` geometry without `<text>` nodes, preserving inner counters and packing multi-sheet layouts automatically.
-- **Workshop Workflow:** Pairs a touch-friendly Android/web editor (`/`), a PC cutting queue (`/pc-station`), and PIN-protected font and server management (`/settings`).
-- **Interface System:** Styled with an adaptive light/dark frosted glassmorphism specification documented in [`DESIGN.md`](https://github.com/Lemion1/styro-board-studio/blob/main/DESIGN.md).
-
-<br />
+`TypeScript` · `React 19` · `Vite` · `Express` · `SQLite` · `Capacitor` · [DESIGN.md](https://github.com/Lemion1/styro-board-studio/blob/main/DESIGN.md)
 
 ### 02 / [KaryaKampus](https://github.com/Lemion1/karya-kampus)
 
+Academic repository and campus event portal built for Universitas Riau across 10 faculties and 62 study programs. Covers Markdown publications, private PDF delivery via Signed URLs, versioned Sanctum REST APIs (`v1`/`v2`), queued notifications, and Chart.js analytics.
+
 `PHP 8.3+` · `Laravel 13` · `Blade` · `Tailwind CSS v4` · `Flowbite` · `Sanctum`
-
-An academic repository and campus event portal built for Universitas Riau across 10 faculties and 62 study programs. Students, lecturers, and campus administrators use it to publish Markdown notes, distribute private PDF lab modules, and coordinate campus events.
-
-- **Structured Academic Directory:** Organizes publications by faculty and study program, with soft-delete trash recovery, live Ajax filtering, and polymorphic comments.
-- **Security & API Delivery:** Delivers private PDF attachments via Signed URLs, enforces role-based policies and gates, and exposes versioned Sanctum REST endpoints (`v1` / `v2`).
-- **Operations & Verification:** Includes queued in-app notifications, Server-Sent Events activity streaming, Chart.js analytics, and a PHPUnit feature test suite.
 
 ---
 
