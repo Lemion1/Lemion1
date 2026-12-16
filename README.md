@@ -28,6 +28,16 @@ Academic repository and campus event portal built for Universitas Riau across 10
 
 ---
 
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg" />
+  <img src="./assets/contrib-light.svg" alt="Sulthan Ghalib (@Lemion1) real GitHub contribution plotter trail over the last 12 months" width="960" height="232" />
+</picture>
+
+---
+
 ## Other Repositories
 
 | Repository | Category | Stack | Summary |
