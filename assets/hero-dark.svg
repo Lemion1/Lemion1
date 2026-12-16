@@ -1,6 +1,82 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
   <title id="hero-dark-title">Sulthan Ghalib (@Lemion1) GitHub Profile Banner</title>
   <desc id="hero-dark-desc">IT Student building structured academic web platforms, CNC vector workflows, and practical software tools.</desc>
+  <style><![CDATA[
+    .pulse-ring {
+      animation: pulseBeat 2.4s ease-out infinite;
+    }
+    .pulse-kicker {
+      transform-origin: 53px 57px;
+    }
+    .pulse-spec {
+      transform-origin: 890px 62px;
+      animation-delay: 0.4s;
+    }
+    .ticker-1 {
+      animation: tickerCycle 9s cubic-bezier(0.22, 1, 0.36, 1) -0.45s infinite;
+    }
+    .ticker-2 {
+      opacity: 0;
+      animation: tickerCycle 9s cubic-bezier(0.22, 1, 0.36, 1) 2.55s infinite;
+    }
+    .ticker-3 {
+      opacity: 0;
+      animation: tickerCycle 9s cubic-bezier(0.22, 1, 0.36, 1) 5.55s infinite;
+    }
+    @keyframes pulseBeat {
+      0% {
+        transform: scale(1);
+        opacity: 0.72;
+      }
+      70% {
+        transform: scale(2.8);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(2.8);
+        opacity: 0;
+      }
+    }
+    @keyframes tickerCycle {
+      0% {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      5% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      28% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      33% {
+        opacity: 0;
+        transform: translateY(-8px);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-8px);
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-ring,
+      .ticker-1,
+      .ticker-2,
+      .ticker-3 {
+        animation: none !important;
+      }
+      .pulse-ring,
+      .ticker-2,
+      .ticker-3 {
+        opacity: 0 !important;
+      }
+      .ticker-1 {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  ]]></style>
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070D19" />
@@ -23,6 +99,9 @@
     <clipPath id="frame-clip-dark">
       <rect x="1" y="1" width="958" height="278" rx="16" />
     </clipPath>
+    <clipPath id="ticker-clip-dark">
+      <rect x="96" y="224" width="450" height="28" />
+    </clipPath>
   </defs>
 
   <g clip-path="url(#frame-clip-dark)">
@@ -37,6 +116,7 @@
     </g>
 
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+      <circle class="pulse-ring pulse-kicker" cx="53" cy="57" r="3.5" fill="none" stroke="#34D399" stroke-width="1.5" />
       <circle cx="53" cy="57" r="3.5" fill="#34D399" />
       <text x="66" y="61" fill="#34D399" font-size="12" font-weight="600" letter-spacing="0.4" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">@Lemion1 / GitHub Profile</text>
 
@@ -47,12 +127,17 @@
       <text x="48" y="208" fill="#CBD5E1" font-size="14" font-weight="400">workflows, and practical everyday software tools.</text>
 
       <rect x="48" y="236" width="40" height="3" rx="1.5" fill="#10B981" />
-      <text x="100" y="241" fill="#94A3B8" font-size="11.5" font-weight="500" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">TypeScript · PHP / Laravel · Python</text>
+      <g clip-path="url(#ticker-clip-dark)" font-size="11.5" font-weight="500" fill="#94A3B8" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">
+        <text class="ticker-1" x="100" y="241" opacity="1">TypeScript · PHP / Laravel · Python</text>
+        <text class="ticker-2" x="100" y="241" opacity="0">Building web platforms &amp; 1:1 mm CNC tooling</text>
+        <text class="ticker-3" x="100" y="241" opacity="0">Pinned: styro-board-studio &amp; karya-kampus</text>
+      </g>
     </g>
 
     <g>
       <rect x="572" y="38" width="340" height="204" rx="12" fill="#111A2E" fill-opacity="0.88" stroke="#334155" stroke-width="1" />
       <text x="594" y="66" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">PROFILE SPEC</text>
+      <circle class="pulse-ring pulse-spec" cx="890" cy="62" r="3.5" fill="none" stroke="#34D399" stroke-width="1.5" />
       <circle cx="890" cy="62" r="3.5" fill="#34D399" />
       <line x1="594" y1="80" x2="890" y2="80" stroke="#334155" stroke-width="1" />
 
