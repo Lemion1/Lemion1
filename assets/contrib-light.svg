@@ -95,17 +95,17 @@
 
     <g fill="#475569" font-size="10" font-weight="500" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">
       <text x="64" y="62">Dec</text>
-      <text x="112" y="62">Jan</text>
-      <text x="176" y="62">Feb</text>
-      <text x="240" y="62">Mar</text>
-      <text x="320" y="62">Apr</text>
-      <text x="384" y="62">May</text>
-      <text x="464" y="62">Jun</text>
-      <text x="528" y="62">Jul</text>
-      <text x="592" y="62">Aug</text>
-      <text x="672" y="62">Sep</text>
-      <text x="736" y="62">Oct</text>
-      <text x="800" y="62">Nov</text>
+      <text x="160" y="62">Feb</text>
+      <text x="224" y="62">Mar</text>
+      <text x="304" y="62">Apr</text>
+      <text x="368" y="62">May</text>
+      <text x="448" y="62">Jun</text>
+      <text x="512" y="62">Jul</text>
+      <text x="576" y="62">Aug</text>
+      <text x="656" y="62">Sep</text>
+      <text x="720" y="62">Oct</text>
+      <text x="784" y="62">Nov</text>
+      <text x="864" y="62">Dec</text>
       <text x="36" y="95">Mon</text>
       <text x="36" y="127">Wed</text>
       <text x="36" y="159">Fri</text>
@@ -255,13 +255,13 @@
       <circle cx="384" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="384" cy="92" r="1.75" fill="#CBD5E1" />
       <circle cx="384" cy="108" r="1.75" fill="#CBD5E1" />
-      <circle cx="384" cy="124" r="1.75" fill="#CBD5E1" />
       <circle cx="384" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="384" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="384" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="400" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="400" cy="92" r="1.75" fill="#CBD5E1" />
       <circle cx="400" cy="108" r="1.75" fill="#CBD5E1" />
+      <circle cx="400" cy="124" r="1.75" fill="#CBD5E1" />
       <circle cx="400" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="400" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="400" cy="172" r="1.75" fill="#CBD5E1" />
@@ -274,13 +274,13 @@
       <circle cx="416" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="432" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="432" cy="92" r="1.75" fill="#CBD5E1" />
-      <circle cx="432" cy="108" r="1.75" fill="#CBD5E1" />
-      <circle cx="432" cy="124" r="1.75" fill="#CBD5E1" />
       <circle cx="432" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="432" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="432" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="448" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="448" cy="92" r="1.75" fill="#CBD5E1" />
+      <circle cx="448" cy="108" r="1.75" fill="#CBD5E1" />
+      <circle cx="448" cy="124" r="1.75" fill="#CBD5E1" />
       <circle cx="448" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="448" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="448" cy="172" r="1.75" fill="#CBD5E1" />
@@ -328,13 +328,13 @@
       <circle cx="544" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="560" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="560" cy="92" r="1.75" fill="#CBD5E1" />
-      <circle cx="560" cy="108" r="1.75" fill="#CBD5E1" />
-      <circle cx="560" cy="124" r="1.75" fill="#CBD5E1" />
       <circle cx="560" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="560" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="560" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="576" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="576" cy="92" r="1.75" fill="#CBD5E1" />
+      <circle cx="576" cy="108" r="1.75" fill="#CBD5E1" />
+      <circle cx="576" cy="124" r="1.75" fill="#CBD5E1" />
       <circle cx="576" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="576" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="576" cy="172" r="1.75" fill="#CBD5E1" />
@@ -417,13 +417,13 @@
       <circle cx="752" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="768" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="768" cy="92" r="1.75" fill="#CBD5E1" />
-      <circle cx="768" cy="108" r="1.75" fill="#CBD5E1" />
-      <circle cx="768" cy="124" r="1.75" fill="#CBD5E1" />
-      <circle cx="768" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="768" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="768" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="784" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="784" cy="92" r="1.75" fill="#CBD5E1" />
+      <circle cx="784" cy="108" r="1.75" fill="#CBD5E1" />
+      <circle cx="784" cy="124" r="1.75" fill="#CBD5E1" />
+      <circle cx="784" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="784" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="784" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="800" cy="76" r="1.75" fill="#CBD5E1" />
@@ -447,60 +447,54 @@
       <circle cx="832" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="832" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="832" cy="172" r="1.75" fill="#CBD5E1" />
-      <circle cx="848" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="848" cy="92" r="1.75" fill="#CBD5E1" />
       <circle cx="848" cy="108" r="1.75" fill="#CBD5E1" />
-      <circle cx="848" cy="124" r="1.75" fill="#CBD5E1" />
-      <circle cx="848" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="848" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="848" cy="172" r="1.75" fill="#CBD5E1" />
+      <circle cx="864" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="864" cy="92" r="1.75" fill="#CBD5E1" />
       <circle cx="864" cy="108" r="1.75" fill="#CBD5E1" />
+      <circle cx="864" cy="124" r="1.75" fill="#CBD5E1" />
+      <circle cx="864" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="864" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="864" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="880" cy="76" r="1.75" fill="#CBD5E1" />
       <circle cx="880" cy="92" r="1.75" fill="#CBD5E1" />
-      <circle cx="880" cy="108" r="1.75" fill="#CBD5E1" />
-      <circle cx="880" cy="124" r="1.75" fill="#CBD5E1" />
-      <circle cx="880" cy="140" r="1.75" fill="#CBD5E1" />
-      <circle cx="880" cy="156" r="1.75" fill="#CBD5E1" />
       <circle cx="880" cy="172" r="1.75" fill="#CBD5E1" />
       <circle cx="896" cy="76" r="1.75" fill="#CBD5E1" />
-      <circle cx="896" cy="92" r="1.75" fill="#CBD5E1" />
-      <circle cx="896" cy="172" r="1.75" fill="#CBD5E1" />
     </g>
 
-    <path class="trail-path" d="M 400 124 Q 448 108 448.0 116.0 Q 448 124 512.0 116.0 Q 576 108 576.0 116.0 Q 576 124 680.0 116.0 Q 784 108 784.0 116.0 Q 784 124 784.0 132.0 Q 784 140 824.0 108.0 Q 864 76 864.0 100.0 Q 864 124 864.0 132.0 Q 864 140 880.0 124.0 Q 896 108 896.0 116.0 Q 896 124 896.0 132.0 Q 896 140 896.0 148.0 L 896 156" fill="none" stroke="#059669" stroke-opacity="0.58" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4" />
+    <path class="trail-path" d="M 384 124 Q 432 108 432.0 116.0 Q 432 124 496.0 116.0 Q 560 108 560.0 116.0 Q 560 124 664.0 116.0 Q 768 108 768.0 116.0 Q 768 124 768.0 132.0 Q 768 140 808.0 108.0 Q 848 76 848.0 100.0 Q 848 124 848.0 132.0 Q 848 140 864.0 124.0 Q 880 108 880.0 116.0 Q 880 124 880.0 132.0 Q 880 140 880.0 148.0 L 880 156" fill="none" stroke="#059669" stroke-opacity="0.58" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4" />
     <g class="plotter-head">
       <circle cx="0" cy="0" r="7.5" fill="#059669" fill-opacity="0.28" />
       <circle cx="0" cy="0" r="3.8" fill="#047857" />
       <circle cx="0" cy="0" r="1.5" fill="#ECFDF5" />
-      <animateMotion path="M 400 124 Q 448 108 448.0 116.0 Q 448 124 512.0 116.0 Q 576 108 576.0 116.0 Q 576 124 680.0 116.0 Q 784 108 784.0 116.0 Q 784 124 784.0 132.0 Q 784 140 824.0 108.0 Q 864 76 864.0 100.0 Q 864 124 864.0 132.0 Q 864 140 880.0 124.0 Q 896 108 896.0 116.0 Q 896 124 896.0 132.0 Q 896 140 896.0 148.0 L 896 156" dur="8.5s" repeatCount="indefinite" calcMode="linear" />
+      <animateMotion path="M 384 124 Q 432 108 432.0 116.0 Q 432 124 496.0 116.0 Q 560 108 560.0 116.0 Q 560 124 664.0 116.0 Q 768 108 768.0 116.0 Q 768 124 768.0 132.0 Q 768 140 808.0 108.0 Q 848 76 848.0 100.0 Q 848 124 848.0 132.0 Q 848 140 864.0 124.0 Q 880 108 880.0 116.0 Q 880 124 880.0 132.0 Q 880 140 880.0 148.0 L 880 156" dur="8.5s" repeatCount="indefinite" calcMode="linear" />
     </g>
     <g>
-      <rect class="peak-ring" x="569.5" y="117.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 576px 124px; animation-delay: 0.00s;" />
-      <rect class="peak-ring" x="777.5" y="117.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 784px 124px; animation-delay: 0.35s;" />
-      <rect class="peak-ring" x="857.5" y="117.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 864px 124px; animation-delay: 0.70s;" />
-      <rect class="peak-ring" x="889.5" y="101.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 896px 108px; animation-delay: 1.05s;" />
-      <rect class="peak-ring" x="889.5" y="117.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 896px 124px; animation-delay: 1.40s;" />
-      <rect x="396" y="120" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-05-13: level 1</title></rect>
-      <rect x="444" y="104" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-06-02: level 1</title></rect>
-      <rect x="444" y="120" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-06-03: level 1</title></rect>
-      <rect x="572" y="104" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-07-28: level 1</title></rect>
-      <rect x="569.5" y="117.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-07-29: level 4</title></rect>
-      <rect x="778" y="102" width="12" height="12" rx="3.5" fill="#10B981" stroke="#047857" stroke-width="1"><title>2026-10-27: level 3</title></rect>
-      <rect x="777.5" y="117.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-10-28: level 4</title></rect>
-      <rect x="779" y="135" width="10" height="10" rx="3.5" fill="#34D399" stroke="#059669" stroke-width="1"><title>2026-10-29: level 2</title></rect>
-      <rect x="860" y="72" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-11-29: level 1</title></rect>
-      <rect x="857.5" y="117.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-12-02: level 4</title></rect>
-      <rect x="858" y="134" width="12" height="12" rx="3.5" fill="#10B981" stroke="#047857" stroke-width="1"><title>2026-12-03: level 3</title></rect>
-      <rect x="889.5" y="101.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-12-15: level 4</title></rect>
-      <rect x="889.5" y="117.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-12-16: level 4</title></rect>
-      <rect x="891" y="135" width="10" height="10" rx="3.5" fill="#34D399" stroke="#059669" stroke-width="1"><title>2026-12-17: level 2</title></rect>
-      <rect x="891" y="151" width="10" height="10" rx="3.5" fill="#34D399" stroke="#059669" stroke-width="1"><title>2026-12-18: level 2</title></rect>
+      <rect class="peak-ring" x="553.5" y="117.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 560px 124px; animation-delay: 0.00s;" />
+      <rect class="peak-ring" x="761.5" y="117.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 768px 124px; animation-delay: 0.35s;" />
+      <rect class="peak-ring" x="841.5" y="117.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 848px 124px; animation-delay: 0.70s;" />
+      <rect class="peak-ring" x="873.5" y="101.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 880px 108px; animation-delay: 1.05s;" />
+      <rect class="peak-ring" x="873.5" y="117.5" width="13" height="13" rx="4" fill="none" stroke="#059669" stroke-width="1.2" style="transform-origin: 880px 124px; animation-delay: 1.40s;" />
+      <rect x="380" y="120" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-05-13: level 1</title></rect>
+      <rect x="428" y="104" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-06-02: level 1</title></rect>
+      <rect x="428" y="120" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-06-03: level 1</title></rect>
+      <rect x="556" y="104" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-07-28: level 1</title></rect>
+      <rect x="553.5" y="117.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-07-29: level 4</title></rect>
+      <rect x="762" y="102" width="12" height="12" rx="3.5" fill="#10B981" stroke="#047857" stroke-width="1"><title>2026-10-27: level 3</title></rect>
+      <rect x="761.5" y="117.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-10-28: level 4</title></rect>
+      <rect x="763" y="135" width="10" height="10" rx="3.5" fill="#34D399" stroke="#059669" stroke-width="1"><title>2026-10-29: level 2</title></rect>
+      <rect x="844" y="72" width="8" height="8" rx="4" fill="#6EE7B7" stroke="#059669" stroke-width="1"><title>2026-11-29: level 1</title></rect>
+      <rect x="841.5" y="117.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-12-02: level 4</title></rect>
+      <rect x="842" y="134" width="12" height="12" rx="3.5" fill="#10B981" stroke="#047857" stroke-width="1"><title>2026-12-03: level 3</title></rect>
+      <rect x="873.5" y="101.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-12-15: level 4</title></rect>
+      <rect x="873.5" y="117.5" width="13" height="13" rx="4" fill="#047857" stroke="#065F46" stroke-width="1"><title>2026-12-16: level 4</title></rect>
+      <rect x="875" y="135" width="10" height="10" rx="3.5" fill="#34D399" stroke="#059669" stroke-width="1"><title>2026-12-17: level 2</title></rect>
+      <rect x="875" y="151" width="10" height="10" rx="3.5" fill="#34D399" stroke="#059669" stroke-width="1"><title>2026-12-18: level 2</title></rect>
     </g>
 
-    <text x="36" y="208" fill="#475569" font-size="10.5" font-weight="500" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">Synced from github.com/Lemion1 · Updated 2026-12-19</text>
+    <text x="36" y="208" fill="#475569" font-size="10.5" font-weight="500" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">Synced from github.com/Lemion1 · Updated 2026-12-20</text>
 
     <g font-size="10" font-weight="500" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace" fill="#475569">
       <circle cx="674" cy="204" r="1.75" fill="#CBD5E1" />
