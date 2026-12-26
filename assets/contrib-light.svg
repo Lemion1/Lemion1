@@ -467,6 +467,7 @@
       <circle cx="896" cy="124" r="1.75" fill="#CBD5E1" />
       <circle cx="896" cy="140" r="1.75" fill="#CBD5E1" />
       <circle cx="896" cy="156" r="1.75" fill="#CBD5E1" />
+      <circle cx="896" cy="172" r="1.75" fill="#CBD5E1" />
     </g>
 
     <path class="trail-path" d="M 384 124 Q 432 108 432.0 116.0 Q 432 124 496.0 116.0 Q 560 108 560.0 116.0 Q 560 124 664.0 116.0 Q 768 108 768.0 116.0 Q 768 124 768.0 132.0 Q 768 140 808.0 108.0 Q 848 76 848.0 100.0 Q 848 124 848.0 132.0 Q 848 140 864.0 124.0 Q 880 108 880.0 116.0 Q 880 124 880.0 132.0 Q 880 140 880.0 148.0 L 880 156" fill="none" stroke="#059669" stroke-opacity="0.58" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4" />
@@ -499,7 +500,7 @@
       <rect x="875" y="151" width="10" height="10" rx="3.5" fill="#34D399" stroke="#059669" stroke-width="1"><title>2026-12-18: level 2</title></rect>
     </g>
 
-    <text x="36" y="208" fill="#475569" font-size="10.5" font-weight="500" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">Synced from github.com/Lemion1 · Updated 2026-12-25</text>
+    <text x="36" y="208" fill="#475569" font-size="10.5" font-weight="500" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace">Synced from github.com/Lemion1 · Updated 2026-12-26</text>
 
     <g font-size="10" font-weight="500" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace" fill="#475569">
       <circle cx="674" cy="204" r="1.75" fill="#CBD5E1" />
